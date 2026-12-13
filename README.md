@@ -1,15 +1,15 @@
 # 🏎️ SF1000 Custom SimRacing Wheel — ESP32-S3 Native LVGL & Telemetry Firmware
 
-![Platform](https://shields.io)
-![UI](https://shields.io)
-![Protocol](https://shields.io)
-![Status](https://shields.io)
-
 Firmware nativo ad alte prestazioni sviluppato per la corona **Ferrari SF1000** basato su **ESP32-S3** con display **4.3" RGB parallelo (480×272)**, 21 LED indirizzabili **WS2812B** e comunicazione **SPI hardware** con le basi Thrustmaster.
 
 ### 🎥 Video Dimostrativo
 
+<img width="320" height="180" alt="image" src="https://github.com/user-attachments/assets/07990728-16be-44ec-b663-90cac9bd6015" />
+
 [![Guarda il video dimostrativo](https://youtube.com)](https://youtu.be/8zcKX8GY4vc)
+
+
+
 
 ---
 
