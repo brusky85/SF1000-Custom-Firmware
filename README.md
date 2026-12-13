@@ -1,5 +1,7 @@
 
-> 🎥 **Guarda il video dimostrativo qui:** [Inserisci qui il link al tuo video YouTube / GitHub]
+
+
+
 
 
 
@@ -9,6 +11,11 @@ https://ko-fi.com/s/cdf13f5114
 
 Firmware nativo ad alte prestazioni sviluppato per la corona **Ferrari SF1000** basato su **ESP32-S3** con display **4.3" RGB parallelo (480×272)**, 21 LED indirizzabili **WS2812B** e comunicazione **SPI hardware** con le basi Thrustmaster.
 
+### 🎥 Video Dimostrativo
+
+[![Guarda il video dimostrativo](https://youtube.com)](https://youtu.be/8zcKX8GY4vc)
+
+---
 
 ## 🔒 Stato del Progetto & Rilascio File
 
@@ -57,7 +64,9 @@ https://ko-fi.com/s/cdf13f5114
 
 High-performance native firmware developed for the **Ferrari SF1000** sim racing wheel, powered by **ESP32-S3** with a **4.3" parallel RGB display (480×272)**, 21 addressable **WS2812B** LEDs, and hardware **SPI communication** with Thrustmaster wheelbases.
 
-> 🎥 **Watch the showcase video here:** [Insert your YouTube / GitHub video link here]
+### 🎥 Showcase Video
+
+[![Watch the showcase video](https://youtube.com)](https://youtu.be/8zcKX8GY4vc)
 
 ---
 
