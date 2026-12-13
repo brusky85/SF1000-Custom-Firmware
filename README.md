@@ -1,13 +1,9 @@
-
-
-
-
-
-
-
 # 🏎️ SF1000 Custom SimRacing Wheel — ESP32-S3 Native LVGL & Telemetry Firmware
 
-https://ko-fi.com/s/cdf13f5114
+![Platform](https://shields.io)
+![UI](https://shields.io)
+![Protocol](https://shields.io)
+![Status](https://shields.io)
 
 Firmware nativo ad alte prestazioni sviluppato per la corona **Ferrari SF1000** basato su **ESP32-S3** con display **4.3" RGB parallelo (480×272)**, 21 LED indirizzabili **WS2812B** e comunicazione **SPI hardware** con le basi Thrustmaster.
 
@@ -25,11 +21,11 @@ Firmware nativo ad alte prestazioni sviluppato per la corona **Ferrari SF1000** 
 
 ---
 
-## ☕ Sostieni il Progetto (Buy Me a Coffee)
+## ☕ Sostieni il Progetto (Ko-fi)
 
 Lo sviluppo hardware e software di questo firmware richiede centinaia di ore di progettazione, test su banco e prototipazione. Se apprezzi il lavoro svolto e vuoi contribuire alla continuazione dello sviluppo:
 
-👉 **[Offrimi un caffè su Buy Me a Coffee / Ko-fi](https://buymeacoffee.com)** *(sostituisci con il tuo link personale)*
+👉 **[Offrimi un caffè su Ko-fi](https://ko-fi.com/s/cdf13f5114)**
 
 Ogni contributo aiuta direttamente a finanziare prototipi, componenti e nuove funzionalità!
 
@@ -57,10 +53,9 @@ Ogni contributo aiuta direttamente a finanziare prototipi, componenti e nuove fu
 * **Bridge Telemetria Multi-Simulatore:** Ricezione pacchetti UDP a bassa latenza (Assetto Corsa, ACC, F1, iRacing, ecc.).
 * **Aggiornamenti Over-The-Air (OTA):** Aggiornamento firmware via Wi-Fi senza aprire la corona.
 
+---
 
-# 🏎️ SF1000 Custom SimRacing Wheel — ESP32-S3 Native LVGL & Telemetry Firmware
-
-https://ko-fi.com/s/cdf13f5114
+# 🇬🇧 SF1000 Custom SimRacing Wheel — ESP32-S3 Native LVGL & Telemetry Firmware
 
 High-performance native firmware developed for the **Ferrari SF1000** sim racing wheel, powered by **ESP32-S3** with a **4.3" parallel RGB display (480×272)**, 21 addressable **WS2812B** LEDs, and hardware **SPI communication** with Thrustmaster wheelbases.
 
@@ -78,11 +73,11 @@ High-performance native firmware developed for the **Ferrari SF1000** sim racing
 
 ---
 
-## ☕ Support the Project (Buy Me a Coffee)
+## ☕ Support the Project (Ko-fi)
 
 Developing this custom hardware and native firmware requires hundreds of hours of engineering, bench testing, and prototyping. If you appreciate the work and want to help keep this project alive and moving forward:
 
-👉 **[Support my work on Buy Me a Coffee / Ko-fi](https://buymeacoffee.com)** *(replace with your personal link)*
+👉 **[Support my work on Ko-fi](https://ko-fi.com/s/cdf13f5114)**
 
 Every coffee directly funds new hardware revisions, components, and upcoming features!
 
